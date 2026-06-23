@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的個人網站</title>
+    <meta name="description"
+    content="Weiling Chen 的個人作品集網站，展示 Customer Success、Account Management、MarTech、SaaS 專案經驗，以及網站設計與數位解決方案作品。">
+    <meta name="description">
+
+    <link rel="canonical">
+
+    <meta name="twitter:card"
+    content="summary_large_image">
+
+    <meta name="twitter:title"
+    content="Weiling Chen｜Customer Success & Digital Solutions Portfolio">
+
+    <meta name="twitter:description"
+    content="Customer Success、MarTech、SaaS 專案經驗與數位作品展示。">
+
+    <meta name="twitter:image"
+    content="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            line-height: 1.6;
+        }
+
+        header,
+        nav,
+        main,
+        section,
+        aside,
+        footer {
+            padding: 20px;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            text-align: center;
+        }
+
+        nav {
+            background: #555;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        section,
+        aside {
+            background: white;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 200px;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #ccc;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 20px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- header：網站頁首 -->
+    <header>
+        <h1>我的個人網站</h1>
+        <h2>歡迎來到我的作品集</h2>
+    </header>
+
+    <!-- nav：網站導覽列 -->
+    <nav>
+        <a href="#about">關於我</a>
+        <a href="#skills">技能表</a>
+        <a href="#contact">聯絡我</a>
+    </nav>
+
+    <!-- main：主要內容區 -->
+    <main>
+
+        <!-- section：個人介紹 -->
+        <section id="about">
+
+            <h3>關於我</h3>
+            <h4>個人簡介</h4>
+            <h5>學習歷程</h5>
+            <h6>未來目標</h6>
+
+            <!-- article：獨立內容 -->
+            <article>
+
+                <!-- p：段落 -->
+                <p>
+                    大家好，我是王小明。<br>
+                    目前正在學習 HTML、CSS 與 JavaScript。<br>
+                    希望未來成為一位前端工程師。
+                </p>
+
+                <!-- a：超連結 -->
+                <p>
+                    個人作品參考：
+                    <a href="https://github.com" target="_blank">
+                        GitHub
+                    </a>
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- section：圖片展示 -->
+        <section>
+
+            <h3>個人照片</h3>
+
+            <!-- img：圖片 -->
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500"
+                alt="個人照片">
+
+        </section>
+
+        <!-- section：技能表格 -->
+        <section id="skills">
+
+            <h3>技能列表</h3>
+
+            <!-- table：表格 -->
+            <table>
+
+                <tr>
+                    <th>技能</th>
+                    <th>熟悉程度</th>
+                </tr>
+
+                <tr>
+                    <td>HTML</td>
+                    <td>★★★★★</td>
+                </tr>
+
+                <tr>
+                    <td>CSS</td>
+                    <td>★★★★☆</td>
+                </tr>
+
+                <tr>
+                    <td>JavaScript</td>
+                    <td>★★★☆☆</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- aside：補充資訊 -->
+        <aside>
+
+            <h3>興趣愛好</h3>
+
+            <p>
+                喜歡閱讀、旅行、攝影與網頁設計。
+            </p>
+
+        </aside>
+
+        <!-- section：聯絡表單 -->
+        <section id="contact">
+
+            <h3>聯絡我</h3>
+
+            <!-- form：表單 -->
+            <form>
+
+                <label for="name">姓名</label>
+                <input id="name" type="text" placeholder="請輸入姓名">
+
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="請輸入 Email">
+
+                <label for="message">留言內容</label>
+                <textarea id="message" rows="5" placeholder="請輸入留言"></textarea>
+
+                <button type="submit">送出</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- footer：網站頁尾 -->
+    <footer>
+        <p>© 2026 我的個人網站 All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
